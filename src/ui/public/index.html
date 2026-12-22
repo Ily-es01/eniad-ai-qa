@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENIAD AI QA — Control Center</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>ENIAD AI QA</h1>
+      <p class="subtitle">AI-Assisted &amp; Deterministic Playwright QA Platform for ENIAD Gestion</p>
+    </div>
+    <div id="env-status" class="status-pills">Checking environment…</div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Natural-Language Test Planner</h2>
+      <p class="muted">Describe a testing objective in French or English. Generated plans are validated with Zod before execution.</p>
+      <div class="planner-row">
+        <input id="objective-input" type="text" placeholder="e.g. Verify that an Enseignant cannot access /scolarite/imports/nouveau" />
+        <button id="plan-btn" class="btn btn-primary" type="button">Generate Plan</button>
+      </div>
+      <div id="plan-output" class="plan-box hidden"></div>
+    </section>
+
+    <div class="grid-two">
+      <section class="card">
+        <h2>2. Predefined Deterministic Scenarios</h2>
+        <div id="scenarios-list" class="list"></div>
+      </section>
+
+      <section class="card">
+        <h2>3. Execution History &amp; Evidence</h2>
+        <div id="history-list" class="list"></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>4. Discovered ENIAD Gestion Routes</h2>
+      <div id="discovery-table"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
