@@ -35,7 +35,7 @@ npm install
 cp .env.example .env
 ```
 
-Edit `.env` with your synthetic test account credentials (`TEST_SCOLARITE_*`, `TEST_ENSEIGNANT_*`, `TEST_ETUDIANT_*`, etc.). Never commit `.env`.
+Edit `.env` with your synthetic test account credentials for the two active roles (`TEST_SCOLARITE_*`, `TEST_ETUDIANT_*`). Never commit `.env`. (`ENSEIGNANT`, `DIRECTION`, and `COORDONNATEUR` are currently out of scope / not implemented.)
 
 To enable optional Gemini AI planning (otherwise deterministic mode runs automatically):
 
@@ -81,3 +81,12 @@ npm run report          # Open Playwright HTML report
 
 - **QA Dashboard (`http://localhost:4300`):** View live environment status, execution history (`PASS` / `FAIL` / `BLOCKED` / `SKIPPED`), and open per-run HTML reports (`reports/runs/<runId>/report.html`) with screenshots and `trace.zip`.
 - **Playwright HTML Report:** `npm run report` opens `playwright-report/index.html`.
+
+---
+
+## Documentation & Coverage
+
+- `docs/SCOLARITE-COVERAGE-MATRIX.md` — Scolarité & RBAC scenario coverage matrix
+- `docs/SCOLARITE-FRONTEND-AUDIT.md` — Scolarité frontend delivery audit
+- `docs/SCOLARITE-DELIVERY-ROADMAP.md` — Prioritized frontend, backend/Gateway, and QA roadmap
+- `docs/PROGRESS.md` — Milestone and QA triage log
